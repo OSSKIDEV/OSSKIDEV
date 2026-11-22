@@ -9,23 +9,22 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Ne
 <rect x=".5" y=".5" width="1199" height="299" rx="18" fill="#07090f" stroke="#262a36"/>
 <text class="mono" x="40" y="50" font-size="13" letter-spacing="3" fill="#9399a9">TIMELINE · LAST 12 MONTHS</text>
 <text class="mono" x="1150" y="50" font-size="13" text-anchor="end" fill="#9399a9">V1 commits · A1 languages</text>
-<line x1="150" y1="98" x2="150" y2="108" stroke="#9399a9"/>
-<text class="mono" x="154" y="94" font-size="11" fill="#9399a9">NOV</text><line x1="206.60377358490567" y1="98" x2="206.60377358490567" y2="108" stroke="#9399a9"/>
-<text class="mono" x="210.60377358490567" y="94" font-size="11" fill="#9399a9">DEC</text><line x1="282.07547169811323" y1="98" x2="282.07547169811323" y2="108" stroke="#9399a9"/>
-<text class="mono" x="286.07547169811323" y="94" font-size="11" fill="#9399a9">JAN</text><line x1="357.54716981132077" y1="98" x2="357.54716981132077" y2="108" stroke="#9399a9"/>
-<text class="mono" x="361.54716981132077" y="94" font-size="11" fill="#9399a9">FEB</text><line x1="433.0188679245283" y1="98" x2="433.0188679245283" y2="108" stroke="#9399a9"/>
-<text class="mono" x="437.0188679245283" y="94" font-size="11" fill="#9399a9">MAR</text><line x1="527.3584905660377" y1="98" x2="527.3584905660377" y2="108" stroke="#9399a9"/>
-<text class="mono" x="531.3584905660377" y="94" font-size="11" fill="#9399a9">APR</text><line x1="602.8301886792453" y1="98" x2="602.8301886792453" y2="108" stroke="#9399a9"/>
-<text class="mono" x="606.8301886792453" y="94" font-size="11" fill="#9399a9">MAY</text><line x1="697.1698113207548" y1="98" x2="697.1698113207548" y2="108" stroke="#9399a9"/>
-<text class="mono" x="701.1698113207548" y="94" font-size="11" fill="#9399a9">JUN</text><line x1="772.6415094339623" y1="98" x2="772.6415094339623" y2="108" stroke="#9399a9"/>
-<text class="mono" x="776.6415094339623" y="94" font-size="11" fill="#9399a9">JUL</text><line x1="848.1132075471698" y1="98" x2="848.1132075471698" y2="108" stroke="#9399a9"/>
-<text class="mono" x="852.1132075471698" y="94" font-size="11" fill="#9399a9">AUG</text><line x1="942.4528301886793" y1="98" x2="942.4528301886793" y2="108" stroke="#9399a9"/>
-<text class="mono" x="946.4528301886793" y="94" font-size="11" fill="#9399a9">SEP</text><line x1="1017.9245283018869" y1="98" x2="1017.9245283018869" y2="108" stroke="#9399a9"/>
-<text class="mono" x="1021.9245283018869" y="94" font-size="11" fill="#9399a9">OCT</text><line x1="1093.3962264150944" y1="98" x2="1093.3962264150944" y2="108" stroke="#9399a9"/>
-<text class="mono" x="1097.3962264150944" y="94" font-size="11" fill="#9399a9">NOV</text>
+<line x1="187.73584905660377" y1="98" x2="187.73584905660377" y2="108" stroke="#9399a9"/>
+<text class="mono" x="191.73584905660377" y="94" font-size="11" fill="#9399a9">DEC</text><line x1="263.20754716981133" y1="98" x2="263.20754716981133" y2="108" stroke="#9399a9"/>
+<text class="mono" x="267.20754716981133" y="94" font-size="11" fill="#9399a9">JAN</text><line x1="338.6792452830189" y1="98" x2="338.6792452830189" y2="108" stroke="#9399a9"/>
+<text class="mono" x="342.6792452830189" y="94" font-size="11" fill="#9399a9">FEB</text><line x1="414.1509433962264" y1="98" x2="414.1509433962264" y2="108" stroke="#9399a9"/>
+<text class="mono" x="418.1509433962264" y="94" font-size="11" fill="#9399a9">MAR</text><line x1="508.49056603773585" y1="98" x2="508.49056603773585" y2="108" stroke="#9399a9"/>
+<text class="mono" x="512.4905660377358" y="94" font-size="11" fill="#9399a9">APR</text><line x1="583.9622641509434" y1="98" x2="583.9622641509434" y2="108" stroke="#9399a9"/>
+<text class="mono" x="587.9622641509434" y="94" font-size="11" fill="#9399a9">MAY</text><line x1="678.3018867924528" y1="98" x2="678.3018867924528" y2="108" stroke="#9399a9"/>
+<text class="mono" x="682.3018867924528" y="94" font-size="11" fill="#9399a9">JUN</text><line x1="753.7735849056604" y1="98" x2="753.7735849056604" y2="108" stroke="#9399a9"/>
+<text class="mono" x="757.7735849056604" y="94" font-size="11" fill="#9399a9">JUL</text><line x1="829.245283018868" y1="98" x2="829.245283018868" y2="108" stroke="#9399a9"/>
+<text class="mono" x="833.245283018868" y="94" font-size="11" fill="#9399a9">AUG</text><line x1="923.5849056603774" y1="98" x2="923.5849056603774" y2="108" stroke="#9399a9"/>
+<text class="mono" x="927.5849056603774" y="94" font-size="11" fill="#9399a9">SEP</text><line x1="999.0566037735849" y1="98" x2="999.0566037735849" y2="108" stroke="#9399a9"/>
+<text class="mono" x="1003.0566037735849" y="94" font-size="11" fill="#9399a9">OCT</text><line x1="1074.5283018867926" y1="98" x2="1074.5283018867926" y2="108" stroke="#9399a9"/>
+<text class="mono" x="1078.5283018867926" y="94" font-size="11" fill="#9399a9">NOV</text>
 <rect x="40" y="122" width="96" height="40" rx="6" fill="#0e1322" stroke="#262a36"/>
 <text class="mono" x="54" y="146" font-size="11" letter-spacing="1" fill="#9399a9">V1 CODE</text>
-<rect x="150" y="122" width="1000" height="40" rx="4" fill="#0e1322"/><rect x="735.9" y="122" width="16.9" height="40" rx="4" fill="#c6cedd"><title>3 contributions, week of 2026-06-21</title></rect><rect x="1075.5" y="122" width="16.9" height="40" rx="4" fill="#6b7a9c"><title>2 contributions, week of 2026-10-25</title></rect>
+<rect x="150" y="122" width="1000" height="40" rx="4" fill="#0e1322"/><rect x="717.0" y="122" width="16.9" height="40" rx="4" fill="#c6cedd"><title>3 contributions, week of 2026-06-21</title></rect><rect x="1056.7" y="122" width="16.9" height="40" rx="4" fill="#6b7a9c"><title>2 contributions, week of 2026-10-25</title></rect>
 <rect x="40" y="176" width="96" height="30" rx="6" fill="#0e1322" stroke="#262a36"/>
 <text class="mono" x="54" y="195" font-size="11" letter-spacing="1" fill="#9399a9">A1 LANG</text>
 <rect x="150" y="176" width="1000" height="30" rx="4" fill="#0e1322"/><rect x="151.0" y="176" width="622.4" height="30" rx="4" fill="#e34c26" fill-opacity=".9"><title>HTML 62.4%</title></rect><text class="mono" x="160" y="196" font-size="12" font-weight="700" fill="#ffffff">HTML 62%</text><rect x="775.4" y="176" width="209.6" height="30" rx="4" fill="#663399" fill-opacity=".9"><title>CSS 21.2%</title></rect><text class="mono" x="784.4354446784383" y="196" font-size="12" font-weight="700" fill="#ffffff">CSS 21%</text><rect x="987.0" y="176" width="162.0" height="30" rx="4" fill="#f1e05a" fill-opacity=".9"><title>JavaScript 16.4%</title></rect><text class="mono" x="995.9954641179329" y="196" font-size="12" font-weight="700" fill="#161a2b">JavaScript 16%</text>
